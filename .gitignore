@@ -1,0 +1,12 @@
+node_modules/
+dist/
+client/dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+# local tooling artifacts and machine-local config — never commit
+${HOME}/
+.claude/
+CLAUDE.local.md
